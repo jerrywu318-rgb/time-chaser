@@ -4,6 +4,8 @@
 [ext_resource type="Texture2D" uid="uid://b2j75rcl7flrw" path="res://assets/images/player/death.png" id="1_i3pqv"]
 [ext_resource type="Texture2D" uid="uid://dvx4nr44mwon4" path="res://assets/images/player/flight.png" id="2_hqtel"]
 [ext_resource type="Texture2D" uid="uid://cmyi5suyxxjex" path="res://assets/images/player/idle.PNG" id="3_sweqy"]
+[ext_resource type="AudioStream" uid="uid://d4lwy3rxyc0jo" path="res://assets/music/universfield-punch-impact-hit-567196.mp3" id="5_oh5ij"]
+[ext_resource type="AudioStream" uid="uid://bomk8hxdsov50" path="res://assets/music/freesound_community-loopingthrust-95548.mp3" id="6_hp4bs"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2hs0m"]
 atlas = ExtResource("1_i3pqv")
@@ -88,7 +90,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"death",
-"speed": 8.0
+"speed": 9.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -127,3 +129,9 @@ animation = &"death"
 autoplay = "idle"
 frame = 4
 frame_progress = 0.28662163
+
+[node name="HitSound" type="AudioStreamPlayer2D" parent="." unique_id=316762689]
+stream = ExtResource("5_oh5ij")
+
+[node name="RocketSound" type="AudioStreamPlayer2D" parent="." unique_id=226854298]
+stream = ExtResource("6_hp4bs")
